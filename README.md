@@ -4,6 +4,14 @@
 
 ---
 
+## Official NvpwrControl Pro Website by LevinAI
+
+[Official NvpwrControl Pro Website by LevinAI](https://nvpwrcontrol-website.covcemmark.workers.dev/)
+
+NvpwrControl Pro is a **$15 USD one-time purchase** for supported NVIDIA GeForce RTX 20, 30, 40 and 50 Series laptop and desktop GPUs. Tuning controls vary with the device, firmware and driver. Visit the [official Discord](https://discord.gg/4zUyDngZ8S) for downloads after purchase, updates and direct developer support.
+
+---
+
 ## Overview
 
 Modern gaming and workstation laptops enforce strict Total Graphics Power (TGP) ceilings through internal NVIDIA driver policies and Dynamic Boost limits. Standard overclocking utilities like MSI Afterburner can adjust core and memory clock offsets, but they cannot adjust the TGP ceiling beyond the OEM factory limits on laptop GPUs.
