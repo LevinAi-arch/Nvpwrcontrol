@@ -1,0 +1,188 @@
+<img align="right" width="56" height="56" src="assets/brand-mark.svg" alt="NvpwrControl logo">
+
+# NvpwrControl Pro
+
+### Advanced NVIDIA GPU Power & Performance Control
+
+**Developed by LevinAI**
+
+[![OFFICIAL WEBSITE](https://img.shields.io/badge/OFFICIAL_WEBSITE-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://nvpwrcontrol-website.covcemmark.workers.dev/)
+[![GET NVPWRCONTROL PRO](https://img.shields.io/badge/GET_NVPWRCONTROL_PRO-247047?style=for-the-badge)](https://nvpwrcontrol-website.covcemmark.workers.dev/)
+[![JOIN OFFICIAL DISCORD](https://img.shields.io/badge/JOIN_OFFICIAL_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/4zUyDngZ8S)
+[![LATEST UPDATES](https://img.shields.io/badge/LATEST_UPDATES-363D48?style=for-the-badge)](https://discord.com/channels/1554079655970218046/1554106650175213629)
+
+> [!CAUTION]
+> **WARNING — UNAUTHORIZED WEBSITE / SCAM ALERT**
+>
+> The website `www.nvpwrcontrol.site` is NOT the official NvpwrControl Pro website and is not affiliated with or authorized by LevinAI.
+>
+> Do not purchase NvpwrControl Pro through this website. Unauthorized purchases may result in financial loss, invalid product access or unverified software downloads.
+>
+> Purchase NvpwrControl Pro exclusively through our [official website](https://nvpwrcontrol-website.covcemmark.workers.dev/).
+>
+> All legitimate software releases, updates and customer support are available through our [official Discord community](https://discord.gg/4zUyDngZ8S).
+
+**Latest Release: NvpwrControl Pro C98** · Released December 3, 2026
+
+NvpwrControl Pro is an advanced Windows software solution designed to unlock extended NVIDIA GPU power management, performance tuning, electrical control and hardware diagnostics capabilities.
+
+Built for enthusiasts and advanced users who want greater control over their NVIDIA GeForce RTX graphics hardware.
+
+![NvpwrControl by LevinAI for NVIDIA GeForce RTX laptop and desktop GPUs](assets/brand-banner.jpg)
+
+[Current Features](#current-features) · [GPU Compatibility](#supported-gpus--extended-power-limits) · [Control Ranges](#advanced-control-capabilities) · [Get Pro](#get-nvpwrcontrol-pro) · [Releases & Updates](#releases--updates)
+
+## Current Features
+
+| Area | Capabilities |
+| --- | --- |
+| **Advanced GPU power management** | Set runtime TGP and extended power limits beyond factory targets on compatible GPUs. Adjust Board BASE and MAX independently where available, with user-mode tuning and support for persistent power settings. |
+| **Platform power management** | Configure Platform Power Control (PCF), total platform power and overhead. Manage the shared CPU and GPU budget, adjust native boost targets, and read NVIDIA Dynamic Boost limits on compatible laptops. |
+| **Electrical control** | Adjust NVVDD and MSVDD current limits and Board Input Current where exposed. Configure supported voltage demand, MSVDD voltage offsets and voltage ceilings. |
+| **GPU performance tuning** | Adjust GPU core and memory clock offsets and use the extended VRAM offset range on compatible configurations. Preview and apply performance presets for the detected GPU. |
+| **Hardware diagnostics** | Detect and select GPUs, identify the NVIDIA driver and VBIOS, and discover the controls available on the system. Monitor power limits, board power, temperatures and clocks in real time. Verify settings with readback and export diagnostic logs or support JSON. |
+| **Configuration & recovery** | Validate changes before applying them. Save and load profiles, manage startup settings, and restore settings from independent snapshots or reset to the detected baseline. Hardware-dependent checks govern which controls are available. |
+| **Windows interface** | Manage power, current, VRAM tuning, telemetry and diagnostics from a compact control panel with customizable themes. |
+
+### What Makes NvpwrControl Different?
+
+NvpwrControl Pro goes beyond traditional GPU overclocking by providing advanced control over GPU power limits, platform power allocation, electrical parameters and hardware-dependent performance configurations. Integrated telemetry shows the requested limit, the active limit and measured GPU draw so you can review each result in the same workspace.
+
+### Interface
+
+![NvpwrControl power, current and VRAM controls on a GeForce RTX 5070 Ti Laptop GPU](assets/interface.webp)
+
+*LevinAI product screenshot on a GeForce RTX 5070 Ti Laptop GPU.*
+
+## Supported GPUs & Extended Power Limits
+
+NvpwrControl Pro supports configurations across GeForce RTX 20, 30, 40 and 50 Series laptop and desktop GPUs. Feature availability may vary depending on GPU architecture, hardware configuration, firmware and NVIDIA driver version.
+
+### Laptop GPUs
+
+The factory column shows NVIDIA’s published GPU subsystem power range, where available. OEM targets can also include Dynamic Boost. C98 profile spans show the built-in profile baseline and the software ceiling. The active range is resolved on each system.
+
+| GPU Model | Standard TGP Range | Extended Configurable Power Limit | Maximum Configurable TGP | Architecture |
+| --- | ---: | --- | --- | --- |
+| RTX 5050 Laptop | 35–100 W | 115–400 W profile span | Up to 400 W | Blackwell |
+| RTX 5060 Laptop | 45–100 W | 115–400 W profile span | Up to 400 W | Blackwell |
+| RTX 5070 Laptop | 50–100 W | 115–400 W profile span | Up to 400 W | Blackwell |
+| RTX 5070 Ti Laptop | 60–115 W | 140–400 W profile span | Up to 400 W | Blackwell |
+| RTX 5080 Laptop | 80–150 W | 175–400 W profile span | Up to 400 W | Blackwell |
+| RTX 5090 Laptop | 95–150 W | 175–400 W profile span | Up to 400 W | Blackwell |
+| RTX 4050 Laptop | 35–115 W | Hardware-resolved | System-specific | Ada Lovelace |
+| RTX 4060 Laptop | 35–115 W | Hardware-resolved | System-specific | Ada Lovelace |
+| RTX 4070 Laptop | 35–115 W | Hardware-resolved | System-specific | Ada Lovelace |
+| RTX 4080 Laptop | 60–150 W | Hardware-resolved | System-specific | Ada Lovelace |
+| RTX 4090 Laptop | 80–150 W | Hardware-resolved | System-specific | Ada Lovelace |
+
+<details>
+<summary>RTX 20 and 30 Series laptop models</summary>
+
+| GPU Model | Standard TGP Range | Extended Configurable Power Limit | Maximum Configurable TGP | Architecture |
+| --- | ---: | --- | --- | --- |
+| RTX 2050 Laptop | OEM-specific | Hardware-resolved | System-specific | Ampere |
+| RTX 2060 Laptop | OEM-specific | Hardware-resolved | System-specific | Turing |
+| RTX 2070 Laptop | OEM-specific | Hardware-resolved | System-specific | Turing |
+| RTX 2070 SUPER Laptop | OEM-specific | Hardware-resolved | System-specific | Turing |
+| RTX 2080 Laptop | OEM-specific | Hardware-resolved | System-specific | Turing |
+| RTX 2080 SUPER Laptop | OEM-specific | Hardware-resolved | System-specific | Turing |
+| RTX 3050 Laptop | 35–80 W | Hardware-resolved | System-specific | Ampere |
+| RTX 3050 A Laptop | 35–50 W | Hardware-resolved | System-specific | Ada Lovelace |
+| RTX 3050 Ti Laptop | 35–80 W | Hardware-resolved | System-specific | Ampere |
+| RTX 3060 Laptop | 60–115 W | Hardware-resolved | System-specific | Ampere |
+| RTX 3070 Laptop | 80–125 W | Hardware-resolved | System-specific | Ampere |
+| RTX 3070 Ti Laptop | 80–125 W | Hardware-resolved | System-specific | Ampere |
+| RTX 3080 Laptop | 80–150 W | Hardware-resolved | System-specific | Ampere |
+| RTX 3080 Ti Laptop | 80–150 W | Hardware-resolved | System-specific | Ampere |
+
+</details>
+
+Factory reference ranges are documented by NVIDIA. [RTX 40 and 50 laptop specifications](https://www.nvidia.com/en-us/geforce/laptops/compare/) · [RTX 30 laptop specifications](https://www.nvidia.com/en-in/geforce/laptops/compare/30-series/).
+
+### Desktop GPUs
+
+Desktop cards use board-specific power ranges. C98 reads the available tuning range for the detected board, VBIOS and driver. NVIDIA reference card power is shown where published. [Official compatibility guide](https://nvpwrcontrol-website.covcemmark.workers.dev/compatibility/).
+
+<details>
+<summary>RTX 20, 30, 40 and 50 Series desktop models</summary>
+
+| GPU Model | Standard TGP Range | Extended Configurable Power Limit | Maximum Configurable TGP | Architecture |
+| --- | ---: | --- | --- | --- |
+| RTX 2060 | 160–185 W | Board-resolved | Board-specific | Turing |
+| RTX 2060 SUPER | 175 W | Board-resolved | Board-specific | Turing |
+| RTX 2070 | 185 W | Board-resolved | Board-specific | Turing |
+| RTX 2070 SUPER | 215 W | Board-resolved | Board-specific | Turing |
+| RTX 2080 | 225 W | Board-resolved | Board-specific | Turing |
+| RTX 2080 SUPER | 250 W | Board-resolved | Board-specific | Turing |
+| RTX 2080 Ti | 260 W | Board-resolved | Board-specific | Turing |
+| RTX 3050 | 70–130 W | Board-resolved | Board-specific | Ampere |
+| RTX 3060 | 170 W | Board-resolved | Board-specific | Ampere |
+| RTX 3060 Ti | 200 W | Board-resolved | Board-specific | Ampere |
+| RTX 3070 | 220 W | Board-resolved | Board-specific | Ampere |
+| RTX 3070 Ti | 290 W | Board-resolved | Board-specific | Ampere |
+| RTX 3080 | 320–350 W | Board-resolved | Board-specific | Ampere |
+| RTX 3080 Ti | 350 W | Board-resolved | Board-specific | Ampere |
+| RTX 3090 | 350 W | Board-resolved | Board-specific | Ampere |
+| RTX 3090 Ti | 450 W | Board-resolved | Board-specific | Ampere |
+| RTX 4060 | 115 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 4060 Ti | 160–165 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 4070 | 200 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 4070 SUPER | 220 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 4070 Ti | 285 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 4070 Ti SUPER | 285 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 4080 | 320 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 4080 SUPER | 320 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 4090 | 450 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 4090 D | 425 W | Board-resolved | Board-specific | Ada Lovelace |
+| RTX 5050 | 130 W | Board-resolved | Board-specific | Blackwell |
+| RTX 5060 | 145 W | Board-resolved | Board-specific | Blackwell |
+| RTX 5060 Ti | 180 W | Board-resolved | Board-specific | Blackwell |
+| RTX 5070 | 250 W | Board-resolved | Board-specific | Blackwell |
+| RTX 5070 Ti | 300 W | Board-resolved | Board-specific | Blackwell |
+| RTX 5080 | 360 W | Board-resolved | Board-specific | Blackwell |
+| RTX 5090 | 575 W | Board-resolved | Board-specific | Blackwell |
+| RTX 5090 D | Board specification | Board-resolved | Board-specific | Blackwell |
+| RTX 5090 D v2 | 575 W | Board-resolved | Board-specific | Blackwell |
+
+Factory values are reference specifications. [NVIDIA desktop comparison](https://www.nvidia.com/en-us/geforce/graphics-cards/compare/) · [RTX 4090 D](https://www.nvidia.cn/geforce/graphics-cards/40-series/rtx-4090-d/) · [RTX 5090 D v2](https://www.nvidia.cn/geforce/graphics-cards/50-series/rtx-5090-d-v2/).
+
+</details>
+
+Maximum configurable power limits do not represent guaranteed sustained GPU power consumption. Actual performance and power consumption depend on hardware configuration, cooling, firmware, electrical limits and available platform power. Changing power settings beyond factory specifications can increase electrical and thermal load.
+
+## Advanced Control Capabilities
+
+These are the C98 software input bounds or, when resolved at runtime, the bounds the active system exposes. The controls can narrow the available interval to match the selected hardware and power plan.
+
+| Parameter | Minimum | Maximum |
+| --- | --- | --- |
+| GPU TGP (runtime) | 5 W software floor, raised by the detected GPU range where applicable | Selected GPU MAX, up to 400 W in the compact power plan |
+| Board BASE Power | Detected board minimum | Selected Board MAX, within the board’s writable range |
+| Board MAX Power | Detected board minimum | Up to 400 W in the compact power plan, within the board’s writable range |
+| PCF Total Power | Selected GPU MAX | Up to 500 W, subject to the adapter and platform power budget |
+| Platform Overhead | 0 W | 500 W input ceiling, subject to the available platform power budget |
+| NVVDD Current Limit | Detected NVVDD lower bound | Detected NVVDD upper bound |
+| MSVDD Current Limit | Detected MSVDD lower bound | Detected MSVDD upper bound |
+| Board Input Current | Detected board lower bound | Detected board upper bound |
+| GPU Core Clock Offset | NVIDIA driver-reported lower bound | NVIDIA driver-reported upper bound |
+| GPU Memory Clock Offset | 0 MHz in the compact VRAM control | Up to +6000 MHz in the compact VRAM control, subject to the active driver range |
+| Voltage Control | −25 mV voltage demand or −100 mV MSVDD offset | +50 mV voltage demand or +100 mV MSVDD offset |
+
+The voltage demand and MSVDD figures are offsets. Firmware voltage ceilings are a separate control available on compatible configurations.
+
+## Get NvpwrControl Pro
+
+**$15 USD — One-time purchase**
+
+- No monthly subscription.
+- Purchase through the NvpwrControl Pro official website and claim access in Discord.
+- Download software updates, get technical support and join the official NvpwrControl community in Discord.
+
+[Get NvpwrControl Pro on the official website](https://nvpwrcontrol-website.covcemmark.workers.dev/) · [Join the official Discord](https://discord.gg/4zUyDngZ8S)
+
+## Releases & Updates
+
+The latest NvpwrControl Pro releases are available exclusively through the official Discord community. All software updates, announcements, release notes and changelogs are published in Discord. Technical support is available through the official Discord community.
+
+This GitHub repository serves as the official public product overview. Earlier public releases remain in the repository’s release archive. For the latest software version and access, visit the official NvpwrControl website and join the Discord server. [Official website](https://nvpwrcontrol-website.covcemmark.workers.dev/) · [Official Discord](https://discord.gg/4zUyDngZ8S).
