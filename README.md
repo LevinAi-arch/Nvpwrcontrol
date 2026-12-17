@@ -12,15 +12,11 @@
 [![LATEST UPDATES](https://img.shields.io/badge/LATEST_UPDATES-363D48?style=for-the-badge)](https://discord.com/channels/1554079655970218046/1554106650175213629)
 
 > [!CAUTION]
-> **WARNING — UNAUTHORIZED WEBSITE / SCAM ALERT**
+> **OFFICIAL NVPWRCONTROL — IMPORTANT CUSTOMER NOTICE**
 >
-> The website `www.nvpwrcontrol.site` is NOT the official NvpwrControl Pro website and is not affiliated with or authorized by LevinAI.
+> LevinAI created the original NvpwrControl and maintains NvpwrControl Pro. The third-party fork and `www.nvpwrcontrol.site` are separate from the official product. Purchase NvpwrControl Pro through the [official website](https://nvpwrcontrol-website.covcemmark.workers.dev/).
 >
-> Do not purchase NvpwrControl Pro through this website. Unauthorized purchases may result in financial loss, invalid product access or unverified software downloads.
->
-> Purchase NvpwrControl Pro exclusively through our [official website](https://nvpwrcontrol-website.covcemmark.workers.dev/).
->
-> All legitimate software releases, updates and customer support are available through our [official Discord community](https://discord.gg/4zUyDngZ8S).
+> [Read the official statement](OFFICIAL_STATEMENT.md)
 
 **Latest Release: NvpwrControl Pro C98** · Released December 3, 2026
 
