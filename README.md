@@ -184,6 +184,10 @@ The voltage demand and MSVDD figures are offsets. Firmware voltage ceilings are 
 - [Original 3DMark screenshots and power panel evidence](https://nvpwrcontrol-website.covcemmark.workers.dev/benchmarks/) with the system and test identified for each result.
 - [GPU report analyzer](https://nvpwrcontrol-website.covcemmark.workers.dev/tools/gpu-report-analyzer/) for inspecting diagnostic data locally in the browser.
 - [Official changelog](https://nvpwrcontrol-website.covcemmark.workers.dev/changelog/) covering public versions and links to the original releases.
+- [LevinAI Research Lab](https://nvpwrcontrol-website.covcemmark.workers.dev/research/) with original 3DMark runs and hardware verification methods.
+- [NVIDIA driver compatibility](https://nvpwrcontrol-website.covcemmark.workers.dev/driver-compatibility/) with versions from published tests and a repeatable update check.
+- [GPU troubleshooting center](https://nvpwrcontrol-website.covcemmark.workers.dev/guides/troubleshooting/) for power limits, throttling and driver issues.
+- [RTX 40 Laptop](https://nvpwrcontrol-website.covcemmark.workers.dev/rtx-40-series/) and [RTX 50 Laptop](https://nvpwrcontrol-website.covcemmark.workers.dev/rtx-50-series/) guides for checking controls and comparing OEM configurations.
 
 ## Releases & Updates
 
