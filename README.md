@@ -177,6 +177,14 @@ The voltage demand and MSVDD figures are offsets. Firmware voltage ceilings are 
 
 [Get NvpwrControl Pro on the official website](https://nvpwrcontrol-website.covcemmark.workers.dev/) · [Join the official Discord](https://discord.gg/4zUyDngZ8S)
 
+## Hardware evidence and technical documentation
+
+- [Hardware compatibility and validation status](https://nvpwrcontrol-website.covcemmark.workers.dev/compatibility/) by GPU and control.
+- [GPU Knowledge Hub](https://nvpwrcontrol-website.covcemmark.workers.dev/gpu-hub/) with laptop models, TGP specifications and practical tuning guides.
+- [Original 3DMark screenshots and power panel evidence](https://nvpwrcontrol-website.covcemmark.workers.dev/benchmarks/) with the system and test identified for each result.
+- [GPU report analyzer](https://nvpwrcontrol-website.covcemmark.workers.dev/tools/gpu-report-analyzer/) for inspecting diagnostic data locally in the browser.
+- [Official changelog](https://nvpwrcontrol-website.covcemmark.workers.dev/changelog/) covering public versions and links to the original releases.
+
 ## Releases & Updates
 
 The latest NvpwrControl Pro releases are available exclusively through the official Discord community. All software updates, announcements, release notes and changelogs are published in Discord. Technical support is available through the official Discord community.
