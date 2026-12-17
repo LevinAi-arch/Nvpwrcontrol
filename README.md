@@ -189,6 +189,9 @@ The voltage demand and MSVDD figures are offsets. Firmware voltage ceilings are 
 - [GPU troubleshooting center](https://nvpwrcontrol-website.covcemmark.workers.dev/guides/troubleshooting/) for power limits, throttling and driver issues.
 - [RTX 40 Laptop](https://nvpwrcontrol-website.covcemmark.workers.dev/rtx-40-series/) and [RTX 50 Laptop](https://nvpwrcontrol-website.covcemmark.workers.dev/rtx-50-series/) guides for checking controls and comparing OEM configurations.
 
+- [RTX 2070 Laptop](https://nvpwrcontrol-website.covcemmark.workers.dev/gpu/rtx-2070-laptop/) and [RTX 3060 Laptop](https://nvpwrcontrol-website.covcemmark.workers.dev/gpu/rtx-3060-laptop/) specifications and available validation for Turing and Ampere.
+- [Verify laptop TGP under load](https://nvpwrcontrol-website.covcemmark.workers.dev/guides/power/verify-laptop-tgp-with-telemetry/) and use the [performance-per-watt calculator](https://nvpwrcontrol-website.covcemmark.workers.dev/tools/performance-per-watt/) with matched benchmark runs.
+
 ## Releases & Updates
 
 The latest NvpwrControl Pro releases are available exclusively through the official Discord community. All software updates, announcements, release notes and changelogs are published in Discord. Technical support is available through the official Discord community.
