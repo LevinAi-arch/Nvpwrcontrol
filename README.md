@@ -1,10 +1,10 @@
 <img align="right" width="56" height="56" src="assets/brand-mark.svg" alt="NvpwrControl logo">
 
-# NvpwrControl Pro by LevinAI
+# NvpwrControl
 
-### Advanced NVIDIA GPU Power & Performance Control
+### NvpwrControl Pro — Official GPU Power & Performance Control Software by LevinAI
 
-**NvpwrControl is the original Windows GPU tuning project by LevinAI.** NvpwrControl Pro is the current commercial edition for compatible NVIDIA GeForce RTX 20, 30, 40 and 50 Series laptops and supported desktops. Available power, clock and telemetry controls depend on the system and driver.
+**NvpwrControl is the original Windows GPU tuning project by LevinAI.** This repository is its official development and public release archive, dating back to September 2026. NvpwrControl Pro is the current commercial edition for compatible NVIDIA GeForce RTX 20, 30, 40 and 50 Series laptops and supported desktops. Available power, clock and telemetry controls depend on the system and driver.
 
 [![OFFICIAL WEBSITE](https://img.shields.io/badge/OFFICIAL_WEBSITE-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://nvpwrcontrol-website.covcemmark.workers.dev/)
 [![GET NVPWRCONTROL PRO](https://img.shields.io/badge/GET_NVPWRCONTROL_PRO-247047?style=for-the-badge)](https://nvpwrcontrol-website.covcemmark.workers.dev/purchase/)
@@ -197,6 +197,8 @@ NvpwrControl Pro is licensed under proprietary terms for components owned by Lev
 - [Verify laptop TGP under load](https://nvpwrcontrol-website.covcemmark.workers.dev/guides/power/verify-laptop-tgp-with-telemetry/) and use the [performance-per-watt calculator](https://nvpwrcontrol-website.covcemmark.workers.dev/tools/performance-per-watt/) with matched benchmark runs.
 
 ## Releases & Updates
+
+The archive starts with the [RTX 5070 Ti Laptop power tool](https://github.com/LevinAi-arch/Nvpwrcontrol/releases/tag/v1.0-beta) on September 14, 2026. The [v2.3.0 release notes](https://github.com/LevinAi-arch/Nvpwrcontrol/releases/tag/v2.3.0) document the move to supported user-mode TGP control on September 28. The [NvpwrControl Pro C98 release notes](https://github.com/LevinAi-arch/Nvpwrcontrol/releases/tag/C98) were published on December 4. See the [official development history](https://nvpwrcontrol-website.covcemmark.workers.dev/changelog/) for public milestones and hardware references.
 
 The latest NvpwrControl Pro releases are available exclusively through the official Discord community. All software updates, announcements, release notes and changelogs are published in Discord. Technical support is available through the official Discord community.
 
