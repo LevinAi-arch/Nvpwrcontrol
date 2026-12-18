@@ -177,6 +177,8 @@ The voltage demand and MSVDD figures are offsets. Firmware voltage ceilings are 
 
 [Get NvpwrControl Pro on the official website](https://nvpwrcontrol-website.covcemmark.workers.dev/) · [Join the official Discord](https://discord.gg/4zUyDngZ8S)
 
+NvpwrControl Pro is licensed under proprietary terms for components owned by LevinAI. [Software License](LICENSE.md) · [End-User License Agreement](EULA.md) · [Third-Party Notices](THIRD-PARTY-NOTICES.md).
+
 ## Hardware evidence and technical documentation
 
 - [Hardware compatibility and validation status](https://nvpwrcontrol-website.covcemmark.workers.dev/compatibility/) by GPU and control.
