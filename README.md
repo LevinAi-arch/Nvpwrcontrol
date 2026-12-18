@@ -1,13 +1,13 @@
 <img align="right" width="56" height="56" src="assets/brand-mark.svg" alt="NvpwrControl logo">
 
-# NvpwrControl Pro
+# NvpwrControl Pro by LevinAI
 
 ### Advanced NVIDIA GPU Power & Performance Control
 
-**Developed by LevinAI**
+**NvpwrControl is the original Windows GPU tuning project by LevinAI.** NvpwrControl Pro is the current commercial edition for compatible NVIDIA GeForce RTX 20, 30, 40 and 50 Series laptops and supported desktops. Available power, clock and telemetry controls depend on the system and driver.
 
 [![OFFICIAL WEBSITE](https://img.shields.io/badge/OFFICIAL_WEBSITE-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://nvpwrcontrol-website.covcemmark.workers.dev/)
-[![GET NVPWRCONTROL PRO](https://img.shields.io/badge/GET_NVPWRCONTROL_PRO-247047?style=for-the-badge)](https://nvpwrcontrol-website.covcemmark.workers.dev/)
+[![GET NVPWRCONTROL PRO](https://img.shields.io/badge/GET_NVPWRCONTROL_PRO-247047?style=for-the-badge)](https://nvpwrcontrol-website.covcemmark.workers.dev/purchase/)
 [![JOIN OFFICIAL DISCORD](https://img.shields.io/badge/JOIN_OFFICIAL_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/4zUyDngZ8S)
 [![LATEST UPDATES](https://img.shields.io/badge/LATEST_UPDATES-363D48?style=for-the-badge)](https://discord.com/channels/1554079655970218046/1554106650175213629)
 
@@ -18,7 +18,9 @@
 >
 > [Read the official statement](OFFICIAL_STATEMENT.md)
 
-**Latest Release: NvpwrControl Pro C98** · Released December 3, 2026
+**Current release notes · [NvpwrControl Pro C98](https://github.com/LevinAi-arch/Nvpwrcontrol/releases/tag/C98)**
+
+[Downloads and updates](https://nvpwrcontrol-website.covcemmark.workers.dev/docs/#download-and-updates) · [Compatibility](https://nvpwrcontrol-website.covcemmark.workers.dev/compatibility/) · [3DMark results](https://nvpwrcontrol-website.covcemmark.workers.dev/benchmarks/) · [Public releases](https://github.com/LevinAi-arch/Nvpwrcontrol/releases) · [Support](https://nvpwrcontrol-website.covcemmark.workers.dev/support/)
 
 NvpwrControl Pro is an advanced Windows software solution designed to unlock extended NVIDIA GPU power management, performance tuning, electrical control and hardware diagnostics capabilities.
 
