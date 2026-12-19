@@ -6,7 +6,7 @@
 
 **NvpwrControl is the original Windows GPU tuning project by LevinAI.** This repository is its official development and public release archive, dating back to September 2026. NvpwrControl Pro is the current commercial edition for compatible NVIDIA GeForce RTX 20, 30, 40 and 50 Series laptops and supported desktops. Available power, clock and telemetry controls depend on the system and driver.
 
-[![OFFICIAL WEBSITE](https://img.shields.io/badge/OFFICIAL_WEBSITE-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://nvpwrcontrol-website.covcemmark.workers.dev/)
+[![Official NvpwrControl website](https://img.shields.io/badge/OFFICIAL_WEBSITE-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://nvpwrcontrol-website.covcemmark.workers.dev/)
 [![GET NVPWRCONTROL PRO](https://img.shields.io/badge/GET_NVPWRCONTROL_PRO-247047?style=for-the-badge)](https://nvpwrcontrol-website.covcemmark.workers.dev/purchase/)
 [![JOIN OFFICIAL DISCORD](https://img.shields.io/badge/JOIN_OFFICIAL_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/4zUyDngZ8S)
 [![LATEST UPDATES](https://img.shields.io/badge/LATEST_UPDATES-363D48?style=for-the-badge)](https://discord.com/channels/1554079655970218046/1554106650175213629)
@@ -202,4 +202,4 @@ The archive starts with the [RTX 5070 Ti Laptop power tool](https://github.com/L
 
 The latest NvpwrControl Pro releases are available exclusively through the official Discord community. All software updates, announcements, release notes and changelogs are published in Discord. Technical support is available through the official Discord community.
 
-This GitHub repository serves as the official public product overview. Earlier public releases remain in the repository’s release archive. For the latest software version and access, visit the official NvpwrControl website and join the Discord server. [Official website](https://nvpwrcontrol-website.covcemmark.workers.dev/) · [Official Discord](https://discord.gg/4zUyDngZ8S).
+This GitHub repository serves as the official public product overview. Earlier public releases remain in the repository’s release archive. For the latest software version and access, visit the official NvpwrControl website and join the Discord server. [Official NvpwrControl website](https://nvpwrcontrol-website.covcemmark.workers.dev/) · [Official Discord](https://discord.gg/4zUyDngZ8S).
