@@ -189,6 +189,7 @@ NvpwrControl Pro is licensed under proprietary terms for components owned by Lev
 - [GPU report analyzer](https://nvpwrcontrol-website.covcemmark.workers.dev/tools/gpu-report-analyzer/) for inspecting diagnostic data locally in the browser.
 - [Official changelog](https://nvpwrcontrol-website.covcemmark.workers.dev/changelog/) covering public versions and links to the original releases.
 - [LevinAI Research Lab](https://nvpwrcontrol-website.covcemmark.workers.dev/research/) with original 3DMark runs and hardware verification methods.
+- Compare [Lenovo LOQ 15IRX9 105 W and 115 W configurations](https://nvpwrcontrol-website.covcemmark.workers.dev/guides/laptop-comparisons/lenovo-loq-15irx9-rtx-4060-105w-vs-115w/) from Lenovo PSREF and [published Cyberpunk 2077 profile tests](https://nvpwrcontrol-website.covcemmark.workers.dev/guides/performance/lenovo-loq-15irx9-cyberpunk-oem-profiles/) from Notebookcheck.
 - [NVIDIA driver compatibility](https://nvpwrcontrol-website.covcemmark.workers.dev/driver-compatibility/) with versions from published tests and a repeatable update check.
 - [GPU troubleshooting center](https://nvpwrcontrol-website.covcemmark.workers.dev/guides/troubleshooting/) for power limits, throttling and driver issues.
 - [RTX 40 Laptop](https://nvpwrcontrol-website.covcemmark.workers.dev/rtx-40-series/) and [RTX 50 Laptop](https://nvpwrcontrol-website.covcemmark.workers.dev/rtx-50-series/) guides for checking controls and comparing OEM configurations.
