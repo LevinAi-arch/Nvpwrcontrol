@@ -1,0 +1,16 @@
+# Evidence index
+
+| Record | Where to inspect |
+| --- | --- |
+| Official repository snapshot reviewed December 21 | [`product` at d241ec7](https://github.com/LevinAi-arch/Nvpwrcontrol/tree/d241ec7522ec55ba0cb33b0ba7ce2beb97b7c8d3) |
+| Public project accounts | [LevinAI repository](https://github.com/LevinAi-arch/Nvpwrcontrol) · [GitHub `timmyy123`](https://github.com/timmyy123) · [Timmy’s fork](https://github.com/timmyy123/nvidia-power-control) · [Timmy’s PR author account](https://github.com/LevinAi-arch/Nvpwrcontrol/pull/15) |
+| Existing official statement and published account | [Official statement at the review snapshot](https://github.com/LevinAi-arch/Nvpwrcontrol/blob/d241ec7522ec55ba0cb33b0ba7ce2beb97b7c8d3/OFFICIAL_STATEMENT.md) |
+| Earlier public branches and releases | [Original `main`](https://github.com/LevinAi-arch/Nvpwrcontrol/commits/main/) · [Original releases](https://github.com/LevinAi-arch/Nvpwrcontrol/releases) · [PR #15](https://github.com/LevinAi-arch/Nvpwrcontrol/pull/15) |
+| Fork release and code trees | [Current fork snapshot](https://github.com/timmyy123/nvidia-power-control/tree/b014bd17b342c6ed1b309c01fdd49f562dd1bbd9) · [Historical source comparison snapshot](https://github.com/timmyy123/nvidia-power-control/tree/7ddcbe37b6e60e79d745815c1461d0b396b15c11) |
+| Versions of the fork’s README | [December 16 expanded history](https://github.com/timmyy123/nvidia-power-control/blob/ad3b45a71aa3b19e36e0b059fb887ef242074bb7/README.md) · [December 17 post-MIT snapshot](https://github.com/timmyy123/nvidia-power-control/blob/7ddcbe37b6e60e79d745815c1461d0b396b15c11/README.md) · [December 20 first dispute section](https://github.com/timmyy123/nvidia-power-control/commit/3cba49e44cce9e2e38029582036dae007efebefc) · [December 20 reviewed version and illustrations](https://github.com/timmyy123/nvidia-power-control/blob/b014bd17b342c6ed1b309c01fdd49f562dd1bbd9/README.md) |
+| Public exhibits in the fork | [Domain AI Overview](https://github.com/timmyy123/nvidia-power-control/blob/b014bd17b342c6ed1b309c01fdd49f562dd1bbd9/README.md#L7-L15) · [Historical branch image](https://github.com/timmyy123/nvidia-power-control/blob/b014bd17b342c6ed1b309c01fdd49f562dd1bbd9/README.md#L27-L41) · [September Discord excerpt](https://github.com/timmyy123/nvidia-power-control/blob/b014bd17b342c6ed1b309c01fdd49f562dd1bbd9/README.md#L43-L51) · [Vercel letter and December Discord selections](https://github.com/timmyy123/nvidia-power-control/blob/b014bd17b342c6ed1b309c01fdd49f562dd1bbd9/README.md#L53-L65) |
+| Technical comparisons and release hashes | [Technical evidence](TECHNICAL_EVIDENCE.md) |
+| Current official purchasing and hosting references | [Official website](https://nvpwrcontrol-website.covcemmark.workers.dev/) · [Cloudflare Workers routes](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) |
+| Correspondence gallery | [Chronological gallery](CORRESPONDENCE.md) · [Full available transcript](TRANSCRIPT.md) · [Earlier evidence captures](SUPPLEMENTAL_CAPTURES.md) · [Original image checksums](screenshots/SHA256SUMS.txt) |
+
+The dates above are the recorded commit or release dates. The positions stated in either party’s public material are attributed accordingly. Third-party customer communications, private Discord URLs, and account identifiers are excluded from this evidence index.

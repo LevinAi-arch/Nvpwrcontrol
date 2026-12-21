@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "S001",
+    "sequence": 1,
+    "period": "sep",
+    "display_dates": "2026-09-28",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "22:20–22:22",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Discord friendship event, both greeting stickers, and Timmy’s request for the free Pro build. LevinAI asks him to keep it private.",
+    "path": "screenshots/S001.png",
+    "sha256": "7b4f2d4cf3dd385971a8fe2fb03bf2794ce65df53e89cc0e5b01daa43cfb1df4",
+    "publication_status": "original file",
+    "visually_checked_quote": "Can I get a free pro version?"
+  },
+  {
+    "id": "S002",
+    "sequence": 2,
+    "period": "sep",
+    "display_dates": "2026-09-28",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "22:22–22:27",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI sends a v2.4.2 beta archive. Timmy discusses RTX 40 support, his pull request, and Secure Boot testing.",
+    "path": "screenshots/S002.png",
+    "sha256": "918884b10f1e123ec15ddd4d3a23f800cc4f3127ff0a06b08162419886179a3e",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S003",
+    "sequence": 3,
+    "period": "sep",
+    "display_dates": "2026-09-28",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "22:27–22:29",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Both discuss how they use AI in development. LevinAI sends BW.zip and Timmy offers a premium code in return.",
+    "path": "screenshots/S003.png",
+    "sha256": "73e7e2876efece9400fe2a2cf601cae1b73a1731c06777b984f9f9b3188a0503",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S004",
+    "sequence": 4,
+    "period": "sep",
+    "display_dates": "2026-09-28",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "22:29–22:33",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "They discuss another application’s premium access and a driver-based experiment. The activation link is marked REDACTED.",
+    "path": "screenshots/S004.png",
+    "sha256": "42bca95df515deb19950916760d6f2387d6205e7b098ec9ea693fa44e5fbbc03",
+    "publication_status": "only the access link was redacted",
+    "source_sha256": "f99f8785994c12d0961cfafef8fa75ae3f9a5466c9ce3ccc12fd1ca3ccc63329"
+  },
+  {
+    "id": "S005",
+    "sequence": 5,
+    "period": "sep",
+    "display_dates": "2026-09-28 to 2026-09-29",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-09-28 22:42–23:13 · 2026-09-29 12:14–13:15",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy offers to return his updated files. LevinAI shares a newer build and Timmy posts a link and describes his RTX 40 addition.",
+    "path": "screenshots/S005.png",
+    "sha256": "014fa155cf035db9b93b26215a2169d3016e1367b5c5cd0e659ded40dd69fc0a",
+    "publication_status": "only the access link was redacted",
+    "source_sha256": "0fb1d1e59b5b6b4db45209082044485ef01e19d3b5b80ede590f7851214d7254"
+  },
+  {
+    "id": "S006",
+    "sequence": 6,
+    "period": "sep",
+    "display_dates": "2026-09-29",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "13:15–13:21",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI asks about RTX 40 in v2.4.2. Timmy confirms and posts a benchmark from his laptop.",
+    "path": "screenshots/S006.png",
+    "sha256": "464221023658b2ad1bfaff2b60a2d8219a42a7b055a57e5dddf2dba64f7d20b2",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S007",
+    "sequence": 7,
+    "period": "sep",
+    "display_dates": "2026-09-29",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "13:19–13:22",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "GPU power use and test settings. Timmy posts a video preview of his test.",
+    "path": "screenshots/S007.png",
+    "sha256": "e6608a9329bd4f07fcfe3ec1bc45d67fdeab3133e160942e874b5b94363db26c",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S008",
+    "sequence": 8,
+    "period": "sep",
+    "display_dates": "2026-09-29",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "13:25–13:30",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Discussion of prior models, another upload attempt, and an error opening a Drive file.",
+    "path": "screenshots/S008.png",
+    "sha256": "5db7bd739072cb5d6e76fd4b0a228f7c97f2477899238ae5819352087ed5c9d6",
+    "publication_status": "only the access link was redacted",
+    "source_sha256": "74578f232f87859c6766020f5ef95bcb8668312dff3dbee20542f6da1fc320b0"
+  },
+  {
+    "id": "S009",
+    "sequence": 9,
+    "period": "sep",
+    "display_dates": "2026-09-29",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "13:30–13:47",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "They agree to send the file by email and discuss the driver examples. An email address is visible in the original.",
+    "path": "screenshots/S009.png",
+    "sha256": "4a5f6ea464671b5aad3db286ed47ff5bb60c0bc523f42209625f48f1dd1af6c3",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S010",
+    "sequence": 10,
+    "period": "sep",
+    "display_dates": "2026-09-29",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "13:47–14:08",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Technical differences between v1.8.0 and v2.4.2, an exchange about sales of each person’s products, and an anti-cheat question.",
+    "path": "screenshots/S010.png",
+    "sha256": "bf8dda5e23fc78c7f3e6f1232ee4b4c0557893af59e6709a81c9b4e47c0e7f81",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S011",
+    "sequence": 11,
+    "period": "sep",
+    "display_dates": "2026-09-29",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:08–15:31",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy posts a game error screenshot, then describes how he resolved it on his device.",
+    "path": "screenshots/S011.png",
+    "sha256": "18bdde0f27d0301599c3c5b0c889ddfec2de4b52fef852a248506a190f6cb2e2",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S012",
+    "sequence": 12,
+    "period": "sep",
+    "display_dates": "2026-09-29",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "15:31–17:54",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy asks who made a video and associated program. LevinAI says the video was made by someone else.",
+    "path": "screenshots/S012.png",
+    "sha256": "fd89552fc74102a4e772bb573dae80b1ffb0e7a65290bc2cf2305c523bdf5d1e",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S013",
+    "sequence": 13,
+    "period": "sep",
+    "display_dates": "2026-09-29",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:57–19:34",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "A private-repository access question, a Discord role, and LevinAI’s suggestion of a future share if the two develop the software together.",
+    "path": "screenshots/S013.png",
+    "sha256": "21949e88d5bcff0a929d75580ffb3658ebff1cfcadf2df9115f02024198ee3af",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S014",
+    "sequence": 14,
+    "period": "sep",
+    "display_dates": "2026-09-29 to 2026-09-30",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-09-29 19:34–19:49 · 2026-09-30 00:04–00:38",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The response to the subscription suggestion, discussion of Stripe and geographical payment restrictions.",
+    "path": "screenshots/S014.png",
+    "sha256": "182c9888af12b48e84ec21972dcd569c77dbdbbf457c4285c8962b7b52c30383",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S015",
+    "sequence": 15,
+    "period": "sep",
+    "display_dates": "2026-09-30",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "00:56–12:37",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Payment and marketing ideas, plus reactions to testing and distribution concerns.",
+    "path": "screenshots/S015.png",
+    "sha256": "f389abfe03ff6852c86fc8cb0663ea542ae91127c00e5395fc0f823b8758fbc4",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S016",
+    "sequence": 16,
+    "period": "sep",
+    "display_dates": "2026-09-30 to 2026-10-03",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-09-30 12:37–18:00 · 2026-10-03 17:34–18:49",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Marketing discussion and a game invitation. This capture spans a change of date.",
+    "path": "screenshots/S016.png",
+    "sha256": "5c03bd4d39d3f6889ff488499b942933c4a3efdad3c40aaa4fca810e078945b0",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S017",
+    "sequence": 17,
+    "period": "oct",
+    "display_dates": "2026-10-03 to 2026-10-12",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-10-03 18:49 · 2026-10-06 01:41–13:56 · 2026-10-11 17:04–21:41 · 2026-10-12 02:56",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy suggests setting up a website that can take payment and provide downloads. LevinAI asks how it would work.",
+    "path": "screenshots/S017.png",
+    "sha256": "4e76d192b166cc5bb992078cb1c16eefd855313b2da8d11785f15aa081a52d59",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S018",
+    "sequence": 18,
+    "period": "oct",
+    "display_dates": "2026-10-12",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "02:56–13:00",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy asks for permission to sell his RTX 40 version and says website payments would use his Stripe account.",
+    "path": "screenshots/S018.png",
+    "sha256": "1c6fc7ddf0ddcde4ee546eb3bee2a1523737a6cff313bfe3c8ae83d9db3afe93",
+    "publication_status": "original file",
+    "visually_checked_quote": "Can I sell my own version that has 40 series support? I’ll give you a cut and you keep selling your version in discord"
+  },
+  {
+    "id": "S019",
+    "sequence": 19,
+    "period": "oct",
+    "display_dates": "2026-10-12 to 2026-10-22",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-10-12 12:40–14:42 · 2026-10-20 22:03 · 2026-10-22 11:36",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI asks about reporting, payouts and joint development. Timmy proposes an equal split for RTX 40 sales and potentially different terms for a merged build.",
+    "path": "screenshots/S019.png",
+    "sha256": "f8004aeca326b1a68ba8c791660e3c033d3ba896680438e889b448e61789c761",
+    "publication_status": "original file",
+    "visually_checked_quote": "50 50"
+  },
+  {
+    "id": "S020",
+    "sequence": 20,
+    "period": "oct",
+    "display_dates": "2026-10-20 to 2026-10-23",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-10-20 22:03 · 2026-10-22 11:36–23:56 · 2026-10-23 06:54",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy says he was using the version LevinAI sent. He shares the address of his storefront.",
+    "path": "screenshots/S020.png",
+    "sha256": "ff00f818aaf25151aeafb8bce5aa19ea94ac6c276dad70e6544f7f6d51eb2616",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S021",
+    "sequence": 21,
+    "period": "oct",
+    "display_dates": "2026-10-23",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "07:07–08:09",
+    "visible_author_headers": [
+      "Timmy"
+    ],
+    "description": "Timmy describes adding support and translations and asks where to download the latest build. The original shows interface and checkout images.",
+    "path": "screenshots/S021.png",
+    "sha256": "6e1ca65ac6f9480fa76f6a45a9f562739bc149b0105eb0af25a43352fffbaf62",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S022",
+    "sequence": 22,
+    "period": "oct",
+    "display_dates": "2026-10-23 to 2026-11-20",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-10-23 12:12–18:26 · 2026-11-04 00:06–22:57 · 2026-11-05 12:21 · 2026-11-06 01:48 · 2026-11-09 11:58 · 2026-11-10 13:35 · 2026-11-20 17:52",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI restores access and permits use of an updated compact build as a base. Later messages ask about progress and sales.",
+    "path": "screenshots/S022.png",
+    "sha256": "3c5375b5786cbdeb656b8828f9c7ce6d01c415d899d439d45beb5d9d424d9797",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S023",
+    "sequence": 23,
+    "period": "nov",
+    "display_dates": "2026-11-20 to 2026-11-22",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-11-20 17:52 · 2026-11-22 02:09–03:01",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI raises communication and support concerns. Both discuss technical differences between v2.4.3 and v2.6.",
+    "path": "screenshots/S023.png",
+    "sha256": "ad1953ee0d4f7157cdc097a083ee98a74352b2ac476048238b1f72186b1294e8",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S024",
+    "sequence": 24,
+    "period": "nov",
+    "display_dates": "2026-11-25 to 2026-11-27",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-11-25 20:52 · 2026-11-27 13:52",
+    "visible_author_headers": [
+      "Mark Levin"
+    ],
+    "description": "LevinAI relays customer reports about support, refund requests, and technical trouble. The original contains customer material.",
+    "path": "screenshots/S024.png",
+    "sha256": "ea3b91edd826e7927d3d8267a91b726e1f5fa2cbb0032404fbc1018007ac33e0",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S025",
+    "sequence": 25,
+    "period": "nov",
+    "display_dates": "2026-11-28 to 2026-12-05",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-11-28 02:38–17:52 · 2026-11-29 18:34 · 2026-11-30 13:09–13:10 · 2026-12-05 10:21",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Later requests for sales figures and Timmy’s response about workload, localization and his contribution.",
+    "path": "screenshots/S025.png",
+    "sha256": "1d68efcdb510010c5089dbc215ffa930828f119b33d82b39ec5ef4e261a536ea",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S026",
+    "sequence": 26,
+    "period": "offer",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "02:13",
+    "visible_author_headers": [
+      "Timmy"
+    ],
+    "description": "Timmy proposes a USD 2,000 escrow transfer of commercial systems and explains the role of search traffic and marketing.",
+    "path": "screenshots/S026.png",
+    "sha256": "e5baef7a4b22fd6079c45deef6714d3d342585ba09807c7aba80affa08eaeff3",
+    "publication_status": "original file",
+    "visually_checked_quote": "I’d like to transfer the .site domain to you and the entire payment, backend, email marketing system to you via escrow and fully exit in exchange for $2k usd"
+  },
+  {
+    "id": "S027",
+    "sequence": 27,
+    "period": "offer",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "02:21",
+    "visible_author_headers": [
+      "Timmy"
+    ],
+    "description": "Timmy shows traffic reports and explains what he believes the infrastructure could provide. The figures are his own evidence and estimates.",
+    "path": "screenshots/S027.png",
+    "sha256": "2c94d933c757074d95560ce434334e8478e961462b8fb3fd27c5c680546704b7",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S028",
+    "sequence": 28,
+    "period": "offer",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "02:28–03:45",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI rejects the characterization of the offer; Timmy distinguishes the website and marketing from the software.",
+    "path": "screenshots/S028.png",
+    "sha256": "a498811b34b0fb92553e3589cf5808e15da99354347907bc4ebaa7d9aef62a4b",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S029",
+    "sequence": 29,
+    "period": "offer",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "03:45–13:04",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI delivers the written withdrawal. The message expressly acknowledges the earlier RTX 40 authorization and states LevinAI’s payment position.",
+    "path": "screenshots/S029.png",
+    "sha256": "2377cc4005609fef5edac3292479dc4298ea80ad14f3d6356b6ff479d4c6987a",
+    "publication_status": "original file",
+    "visually_checked_quote": "I hereby officially and expressly withdraw my previously granted authorization to sell, commercially distribute, and promote my software."
+  },
+  {
+    "id": "S030",
+    "sequence": 30,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "16:08–16:17",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy replies about the MIT notice and the website’s value. LevinAI restates his position on commercial distribution.",
+    "path": "screenshots/S030.png",
+    "sha256": "4ed7fc5e6d66ed9250a3bb934a620ff2d2102a44988f0bc01ec1fd7b62bd0f9e",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S031",
+    "sequence": 31,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "16:18–16:26",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Arguments about NVIDIA policies and authorization. Timmy says payout timing was never set and that he had never refused to pay a share.",
+    "path": "screenshots/S031.png",
+    "sha256": "df65761d98b4e397e2ab4213c222f11f459e9d91f715444a36c74af797c09f35",
+    "publication_status": "original file",
+    "visually_checked_quote": "First of all, we never discussed a date/frequency of the revenue share or any deadlines, and I never refused to pay you the share"
+  },
+  {
+    "id": "S032",
+    "sequence": 32,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "16:26–16:30",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Alternative financial terms and discussion of whether transfer would replace earlier revenue sharing.",
+    "path": "screenshots/S032.png",
+    "sha256": "372a408d1a84aa9d09e48a0d5c7532e982b8b6a88e4a25f7d61ebcf235fe4277",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S033",
+    "sequence": 33,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "16:32–16:39",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI asks for figures and says the withdrawal has been communicated. Timmy calls his offer a proposal and discusses the value he attributes to RTX 40 support.",
+    "path": "screenshots/S033.png",
+    "sha256": "8133f6a9aa3c1993f303f7a539bc14d3371e969c6eb9ae360f19a078575d8eac",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S034",
+    "sequence": 34,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "16:41–16:44",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Both discuss the original contribution, buyer experience and Timmy’s reason for presenting a transfer offer.",
+    "path": "screenshots/S034.png",
+    "sha256": "18ddfaf6dd29b74e1777a938c38803b43f9a196f9faeac797cb0bd7aa514558a",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S035",
+    "sequence": 35,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "16:44–16:52",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy asks how much traffic or revenue might be affected and describes the value of site ownership. The exchange becomes personal.",
+    "path": "screenshots/S035.png",
+    "sha256": "44a62c8dfdbff3ba18a734bb95e322a0ef51bdd1b429d42a6a3f773b98ce0b32",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S036",
+    "sequence": 36,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "16:52–16:58",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy explains that he wants to raise money. LevinAI describes the original free access and reiterates the withdrawal.",
+    "path": "screenshots/S036.png",
+    "sha256": "55caf94ed0cd0927e1aa29aa703421ff44db54cd3338287be22a804b165b6425",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S037",
+    "sequence": 37,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:01–17:05",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The parties discuss possible substitutes for their commercial arrangement and the practicality of a cross-border structure.",
+    "path": "screenshots/S037.png",
+    "sha256": "25a51db118c91c6f2e867b0286fe898bcedf7d9f5b837fd376c3307b3224e8fb",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S038",
+    "sequence": 38,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:05–17:06",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "A further discussion of collaboration, the transfer proposal and use of escrow for payment.",
+    "path": "screenshots/S038.png",
+    "sha256": "ff7ea5bba636f7af9a7bd0e6c54a39e25ff063bbf418ae679fcf660bb01eb4c5",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S039",
+    "sequence": 39,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:09–17:13",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI compares the earlier written permission and withdrawal. Timmy says he is trying to propose a more favorable resolution.",
+    "path": "screenshots/S039.png",
+    "sha256": "6253baff7e6eea2d13dc9964b7ce8eb350494dcded9373e816e4d47f0a4c3acb",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S040",
+    "sequence": 40,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:13–17:17",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The parties discuss a possible exit. Timmy makes a different USD 1,200 proposal after the withdrawal.",
+    "path": "screenshots/S040.png",
+    "sha256": "1767bdb28d0b075f3e66e8af9205896ecebe8d9abb749982038d92bfe4bcf987",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S041",
+    "sequence": 41,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:16–17:23",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy’s revised offer repeats at the top. The parties disagree about driver history and the relative value of development and commercial work.",
+    "path": "screenshots/S041.png",
+    "sha256": "8efc81a4e40d77037c9630e90eff535626ec75c9a146f5fb0aa89f4d2cd3e473",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S042",
+    "sequence": 42,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:23–17:30",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy questions the official site’s hosting address. LevinAI explains why he chose that hosting option.",
+    "path": "screenshots/S042.png",
+    "sha256": "c0d060417b294099d5ed8f65db23115f39972c854baa1085e054014bc99d79aa",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S043",
+    "sequence": 43,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:30–17:38",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI says he removed the earlier notice calling the site a scam. Timmy discusses domains, SEO, and a trial redirect.",
+    "path": "screenshots/S043.png",
+    "sha256": "f5061b16ba699a0ee88df2e1e4f2869a68a17c4cecd193097769e791a858be19",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S044",
+    "sequence": 44,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:39–17:42",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI explains why he no longer trusts the arrangement. Timmy asks about a short trial.",
+    "path": "screenshots/S044.png",
+    "sha256": "8f909c55aa95300902dc48e6871900090a427bf8b644a64afb9babfd94e52d8d",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S045",
+    "sequence": 45,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:40–17:50",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The trial and proposed domain arrangement continue to be discussed. Both express objections.",
+    "path": "screenshots/S045.png",
+    "sha256": "9c7fcdce8f90533868b86cba066a8fed0dfdaa1905b72180e79eba2e81eedaf0",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S046",
+    "sequence": 46,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:50–17:55",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy asks to sell for six months in total, including two elapsed months, and then transfer the operation. LevinAI proposes an alternative ending independent sales.",
+    "path": "screenshots/S046.png",
+    "sha256": "89f3466e68b23f2c7b41d35a97498d8832f0a43a157a93a9164f7b42a0c68843",
+    "publication_status": "original file",
+    "visually_checked_quote": "I will put you in charge of the automation processes for three months, and you will stop selling my software independently."
+  },
+  {
+    "id": "S047",
+    "sequence": 47,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:55–17:59",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy asks for daily payments and proposes initially pointing the domain to LevinAI’s site while retaining ownership.",
+    "path": "screenshots/S047.png",
+    "sha256": "5a2255509793181326e24ac048145d71e948b61f8e824d7b7b7fa17fede2b494",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S048",
+    "sequence": 48,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "17:58–18:01",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The parties compare the proposed redirect and the situation for Timmy’s separate app, including prior sharing of a premium code.",
+    "path": "screenshots/S048.png",
+    "sha256": "7fd04666176b06f9c9a68b721e78093bf119c18abe281497e90c98dcad818618",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S049",
+    "sequence": 49,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "18:03–18:08",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy describes a financial motivation, then says he is open to LevinAI’s proposal and discusses the start and payout schedule.",
+    "path": "screenshots/S049.png",
+    "sha256": "cf07bdb6feb67fcaa4744faed389b77b96d238c5592021a9eaea9098b694fb78",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S050",
+    "sequence": 50,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "18:18",
+    "visible_author_headers": [
+      "Timmy"
+    ],
+    "description": "Timmy discusses retaining localization and automated articles. He identifies one analytics example as belonging to his own app’s site.",
+    "path": "screenshots/S050.png",
+    "sha256": "680db936436b3fc94c750cfb466a8cb2eda852a1c3ee8ac0477404957766ece5",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S051",
+    "sequence": 51,
+    "period": "negotiation",
+    "display_dates": "2026-12-17",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "18:25–23:20",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy discusses traffic, revenue data, and possible payments. LevinAI explains practical constraints and explicitly leaves agreement open.",
+    "path": "screenshots/S051.png",
+    "sha256": "9f4113f4cc7733c4e96a15f0c1a63168e38d7d4146d92def0be5d9021f8ca808",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S052",
+    "sequence": 52,
+    "period": "negotiation",
+    "display_dates": "2026-12-17 to 2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "2026-12-17 23:20–23:36 · 2026-12-18 00:06",
+    "visible_author_headers": [
+      "Mark Levin"
+    ],
+    "description": "LevinAI restates that the proposal is hypothetical and asks about sales. The screenshot spans the next date divider.",
+    "path": "screenshots/S052.png",
+    "sha256": "db67fceeb381e9ae018adbe04285b5a00017f00b9b8f7a47192e5b3d12011201",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S053",
+    "sequence": 53,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "00:06–01:05",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy gives an unaudited sales-range answer and says he accepted a new offer. LevinAI disputes mutual acceptance and maintains the earlier withdrawal.",
+    "path": "screenshots/S053.png",
+    "sha256": "5877cc83d8331161c06848497ea9e37a7d866f24c0eb4267da51abb85ae3d43e",
+    "publication_status": "original file",
+    "visually_checked_quote": "Yeah you said that then gave a new offer which I accepted"
+  },
+  {
+    "id": "S054",
+    "sequence": 54,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "01:05–01:10",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Both dispute how to read the suggestion, the date boundary and whether a later message confirmed an agreement.",
+    "path": "screenshots/S054.png",
+    "sha256": "32b7bd49844fd75c76e1817cc1a2cf43b896fab9558cdf845fe8cf3b748a2cd9",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S055",
+    "sequence": 55,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "01:12–01:15",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy gives his account of who first suggested sharing. LevinAI explains his distinction between the original and hypothetical later terms.",
+    "path": "screenshots/S055.png",
+    "sha256": "c69cf295bbb338be240cdc6902605a53c923a3a7daf559214e9adb6f0a0ce045",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S056",
+    "sequence": 56,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "01:15–01:24",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy proposes another split. LevinAI says the original payment issue must be addressed before alternative terms.",
+    "path": "screenshots/S056.png",
+    "sha256": "0aeb910e89273160819099a2e2861b5129b1b7f513a495db161e7ec058f2a7b9",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S057",
+    "sequence": 57,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "01:24–01:50",
+    "visible_author_headers": [
+      "Mark Levin"
+    ],
+    "description": "LevinAI repeats the absence of mutual confirmation and sets out further conditional terms.",
+    "path": "screenshots/S057.png",
+    "sha256": "b17a1b16d733c3959e49b01db1c56cee71f573256d16e7152b6debc74a0276c9",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S058",
+    "sequence": 58,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "01:50",
+    "visible_author_headers": [
+      "Mark Levin"
+    ],
+    "description": "A longer conditional proposal about future customer referrals, attribution, the payout schedule and the separate existing dispute.",
+    "path": "screenshots/S058.png",
+    "sha256": "4e55e9c51806d9ab482b754614a6a103dd5be35800f9ad0fc52ec583a7b68526",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S059",
+    "sequence": 59,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "01:57–11:46",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The parties disagree over the word “hypothetical.” Timmy distinguishes his marketing assets from the software.",
+    "path": "screenshots/S059.png",
+    "sha256": "efb7cac82b55e3706b5776a573db0cb346f8812ad10fba54e30b3593d0af79a8",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S060",
+    "sequence": 60,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "11:46",
+    "visible_author_headers": [
+      "Mark Levin"
+    ],
+    "description": "LevinAI distinguishes the previous Vercel outcome from the new dispute and describes his understanding of the earlier permission.",
+    "path": "screenshots/S060.png",
+    "sha256": "4e03476ef6e0e40d95da217838a80243fbc67768fcfa7cc09d31faa5a2eb217c",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S061",
+    "sequence": 61,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "11:57",
+    "visible_author_headers": [
+      "Mark Levin"
+    ],
+    "description": "LevinAI continues that explanation and discusses how he used questions in this negotiation.",
+    "path": "screenshots/S061.png",
+    "sha256": "a77fe719266091be7b824c73da871fb581a92e7786437c5af7f2862e6919a1cd",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S062",
+    "sequence": 62,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "11:57–12:09",
+    "visible_author_headers": [
+      "Mark Levin"
+    ],
+    "description": "LevinAI describes the discussion as a trial close and asks which words are claimed to grant renewed authorization.",
+    "path": "screenshots/S062.png",
+    "sha256": "761671058c453e0fb263b878685c73d1241fa8b7dc95a7ffc93d2d0a8b5fc22c",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S063",
+    "sequence": 63,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "12:09–12:46",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI reiterates the conditions and asks for a sales report. Timmy says he was still waiting for a go signal to point the domain at LevinAI’s site.",
+    "path": "screenshots/S063.png",
+    "sha256": "a06a4b322b49b71c37aa8b761dde69c402fa09c45c2a34f5ace7208f5b349f3b",
+    "publication_status": "original file",
+    "visually_checked_quote": "I was waiting for your go signal since yesterday to point the domain to your site but you never gave the signal"
+  },
+  {
+    "id": "S064",
+    "sequence": 64,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "12:51–12:56",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The parties dispute whether they reached an agreement and discuss use of translation tools.",
+    "path": "screenshots/S064.png",
+    "sha256": "75beb23edf4c1f3c9600fc5bd35fd25bb7b9bdd3d241e86f537ff71dcfd0f0cc",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S065",
+    "sequence": 65,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "12:54–12:59",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Both continue discussing AI-assisted translation. LevinAI says he uses it to translate his messages.",
+    "path": "screenshots/S065.png",
+    "sha256": "a45ae3ce619b6e2df6dabe873285cc42dfbc27e96c90a844a8f0395b5ff78230",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S066",
+    "sequence": 66,
+    "period": "confirmation",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "12:57–13:08",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI says he will not approve further terms without written rules and returns to the earlier payment issue.",
+    "path": "screenshots/S066.png",
+    "sha256": "08273ca04238127ee64bddbdc2f5cc230ece59fa981ab61a28c13bd2b5e8c68e",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S067",
+    "sequence": 67,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "13:11–13:17",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy raises tax reporting and payments. LevinAI questions the proposed treatment and asks how it relates to the commercial arrangement.",
+    "path": "screenshots/S067.png",
+    "sha256": "fb9c9623fffdfbc5ee415bc2e5c282e6b053529c6c9079165613c7e5fb1f02e6",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S068",
+    "sequence": 68,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:18–14:23",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Both discuss whether a tax identification number is needed. The exchange includes sensitive financial context.",
+    "path": "screenshots/S068.png",
+    "sha256": "7617da4640e4297792f32f1860fee2972b105acb7bd7279ee0306a8287de2ea6",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S069",
+    "sequence": 69,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:23–14:27",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI requests the jurisdiction, payer and legal basis for the requested information and repeats the request for sales data.",
+    "path": "screenshots/S069.png",
+    "sha256": "1f4e8abdcbed8084c8fde33856cd00c6eb4a51e00fb512ade9a3893bfc3fc7e6",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S070",
+    "sequence": 70,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:27–14:31",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The parties continue debating tax treatment, reporting and which documents each would need.",
+    "path": "screenshots/S070.png",
+    "sha256": "d566bdb4bd67803d54e21685ce266740db9acfb40222bdbbb264d8b5fd51bf6d",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S071",
+    "sequence": 71,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:31–14:36",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "They disagree on whether LevinAI should disclose personal tax matters to Timmy.",
+    "path": "screenshots/S071.png",
+    "sha256": "c0f37ff69c30a95f1c8750d0277429015a9ca25afdf225d02a6f86a4161b4787",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S072",
+    "sequence": 72,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:35–14:44",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy asks for identifying information and business registration details. LevinAI asks why they are required.",
+    "path": "screenshots/S072.png",
+    "sha256": "847d8741fbcab55aff438a320b651309cb4d70cb28684404e3b33d6fc106df58",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S073",
+    "sequence": 73,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:44–14:52",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI asks for information about the proposed payer, the required document and the amount before invoicing.",
+    "path": "screenshots/S073.png",
+    "sha256": "1e6b6713388192247b33b2e94dce095f3a560fa914eb8754088be5782ed01c96",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S074",
+    "sequence": 74,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:52–14:57",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy describes his own business position and asks for comparable information. LevinAI raises the difference between jurisdictions.",
+    "path": "screenshots/S074.png",
+    "sha256": "fb4c3043741677440d0c080defe1be92c8092befc0f9625ee261bdaca9de4612",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S075",
+    "sequence": 75,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:55–14:59",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Both continue the discussion of tax requirements and financial reporting. LevinAI repeats his request for a report.",
+    "path": "screenshots/S075.png",
+    "sha256": "b441beda790cc712799d796123885e0f1842153a16b5ba5b9263643376997d72",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S076",
+    "sequence": 76,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "14:59–15:02",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI disputes the request for personal tax information. Timmy asks again for a verifiable business identity.",
+    "path": "screenshots/S076.png",
+    "sha256": "792dd4160d09d4596a797f42d052b04bb2a557f93e9f74c2591286ff06e5098a",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S077",
+    "sequence": 77,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "15:01–15:04",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The parties discuss a basis for disclosing identification or financial information, alongside a disagreement about translation.",
+    "path": "screenshots/S077.png",
+    "sha256": "9395b937d9120db5bf77a9aa1ce3c0c89f2ffd69856561190ea5bed0b28a8bb3",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S078",
+    "sequence": 78,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "15:03–15:05",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "Timmy says he is leaving the exchange. The parties continue discussing translation and the basis for the financial requests.",
+    "path": "screenshots/S078.png",
+    "sha256": "b299f5abdf6cd6d01d0683a6a0f3eb9d41e90a015889178ed67a976279cd95eb",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S079",
+    "sequence": 79,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "15:05–15:10",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The exchange becomes more personal. Timmy repeats that he wants to know who he is dealing with.",
+    "path": "screenshots/S079.png",
+    "sha256": "dec5c67793ee287dcb01a6a06afdef51c54291030dc26b09ca4b801b2371a42c",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S080",
+    "sequence": 80,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "15:14–15:19",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI asks why business identity was raised at this point. Both dispute use of translation or AI.",
+    "path": "screenshots/S080.png",
+    "sha256": "889607e0bb9a3c4fbae8f798fa806dee630218ce579be541c0c5c92050c1f46a",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S081",
+    "sequence": 81,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "15:19–15:22",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "LevinAI describes his view of the prior and later complaints, and his assessment of the relationship.",
+    "path": "screenshots/S081.png",
+    "sha256": "48b567c58df567757f5bbb9a01294f4dcdfb6810694092ecf9f2bfd50756ffaa",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S082",
+    "sequence": 82,
+    "period": "close",
+    "display_dates": "2026-12-18",
+    "participants": "Mark Levin (LevinAI) and Timmy (timmyy123)",
+    "visible_clock_range": "15:22–15:26",
+    "visible_author_headers": [
+      "Mark Levin",
+      "Timmy"
+    ],
+    "description": "The last messages visible in this capture batch. Timmy writes “Blocked,” which appears as a chat message.",
+    "path": "screenshots/S082.png",
+    "sha256": "8aa41fde6d90344b0ffb54d3488956c0d84be9a1f04f933310c5532e01a4a187",
+    "publication_status": "original file"
+  },
+  {
+    "id": "S083",
+    "sequence": 83,
+    "period": "profile",
+    "display_dates": "Profile, no chat date",
+    "participants": "Timmy (timmyy123) · Discord profile",
+    "visible_clock_range": null,
+    "visible_author_headers": [],
+    "description": "Profile capture, separate from the chat timeline. Discord indicates that some profile elements could not be loaded.",
+    "path": "screenshots/S083.png",
+    "sha256": "ed84e83f3b2b82c81bd0ab1aa4b491accf524b9ae7349c1c63bfa6c9f59245af",
+    "publication_status": "original file"
+  }
+]

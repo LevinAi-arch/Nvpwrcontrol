@@ -17,6 +17,53 @@
 > LevinAI created the original NvpwrControl and maintains NvpwrControl Pro. The third-party fork and `www.nvpwrcontrol.site` are separate from the official product. Purchase NvpwrControl Pro through the [official website](https://nvpwrcontrol-website.covcemmark.workers.dev/).
 >
 > [Read the official statement](OFFICIAL_STATEMENT.md)
+>
+> **[Read the correspondence history and view the screenshots](docs/project-history/CORRESPONDENCE.md)**
+
+<details>
+<summary><strong>Selective Presentation of Our Commercial Relationship and Subsequent Negotiations</strong></summary>
+
+In his [GitHub repository](https://github.com/timmyy123/nvidia-power-control), Timmy presents our December negotiations in a manner that, in my view, creates a misleading impression of who initiated discussions about continuing our commercial relationship.
+
+His account omits several important circumstances that are documented in our correspondence.
+
+First, Timmy was the person who originally proposed a 50/50 commercial arrangement on October 12, 2026, after receiving free access to my software and requesting permission to sell it.
+
+Despite the arrangement he personally proposed, I have not received a single payment representing my agreed share of the proceeds from his sales.
+
+Furthermore, during our December discussions, Timmy himself repeatedly proposed different commercial solutions. He emphasized the value of the marketing infrastructure he had developed around NvpwrControl, expressed concern about losing that work, and explicitly stated that he needed money.
+
+His proposals included:
+
+- Transferring the website and commercial infrastructure to me for $2,000.
+- Continuing independent sales for a total period of six months before transferring the infrastructure.
+- Redirecting his domain to my website.
+- Establishing a new revenue-sharing arrangement.
+
+Only after these proposals did I attempt to find a possible constructive resolution to the conflict.
+
+My proposal was hypothetical and concerned potential future cooperation under revised conditions, including the termination of his independent sales. I also sought to resolve the outstanding financial obligations arising from the original 50/50 arrangement that Timmy himself had proposed.
+
+**My attempt to resolve the conflict should not be interpreted as an unconditional renewal of his previous permission to sell my software.**
+
+Ultimately, no new agreement was reached. I received no payment under the original commercial arrangement, and Timmy subsequently blocked me on Discord.
+
+Based on my personal experience, I no longer consider Timmy to be a reliable commercial partner, and I would not enter into another business arrangement with him.
+
+My concerns are based on the history of our commercial relationship, the absence of payments, our subsequent negotiations, and what I consider a selective presentation of those events in his public repository.
+
+For this reason, I am providing the complete available correspondence history, rather than selectively publishing only messages that are favourable to my position.
+
+I encourage every reader, particularly anyone considering a commercial partnership with Timmy, to carefully examine the documented history and draw their own conclusions regarding his reliability, the fulfilment of his commitments, and the accuracy of his public statements.
+
+I do not ask anyone to accept my conclusions without examining the evidence. The correspondence includes my original permission, the commercial terms he proposed, our subsequent disagreements, my withdrawal of permission, and the unsuccessful attempts to resolve the conflict.
+
+**Every reader has the right to examine the full context and independently decide whose account of these events is supported by the evidence.**
+
+Repository containing Timmy's public statements:\
+[https://github.com/timmyy123/nvidia-power-control](https://github.com/timmyy123/nvidia-power-control)
+
+</details>
 
 **Current release notes · [NvpwrControl Pro C98](https://github.com/LevinAi-arch/Nvpwrcontrol/releases/tag/C98)**
 
@@ -204,3 +251,22 @@ The archive starts with the [RTX 5070 Ti Laptop power tool](https://github.com/L
 The latest NvpwrControl Pro releases are available exclusively through the official Discord community. All software updates, announcements, release notes and changelogs are published in Discord. Technical support is available through the official Discord community.
 
 This GitHub repository serves as the official public product overview. Earlier public releases remain in the repository’s release archive. For the latest software version and access, visit the official NvpwrControl website and join the Discord server. [Official NvpwrControl website](https://nvpwrcontrol-website.covcemmark.workers.dev/) · [Official Discord](https://discord.gg/4zUyDngZ8S).
+
+> [!IMPORTANT]
+> ## **IMPORTANT NOTICE — MY EXPERIENCE WITH TIMMYY123**
+>
+> The maintainer of the third-party NvpwrControl fork initially requested free access to my software, which I provided. He subsequently requested permission to sell a version supporting RTX 40 Series GPUs and personally proposed a 50/50 commercial arrangement.
+>
+> Despite this arrangement, I have not received any share of the proceeds from his sales. My repeated attempts to resolve payment, reporting and customer support issues did not produce a satisfactory resolution.
+>
+> After I requested that he discontinue independent sales, he proposed transferring the commercial infrastructure built around my software to me for $2,000. He later proposed continuing sales for a further period before transferring that infrastructure.
+>
+> Based on my experience, I no longer consider him a reliable commercial partner.
+>
+> **Following his selective publication of our private conversations, I have prepared a documented account of our correspondence, including messages in which I originally granted permission to sell the software and those in which I subsequently withdrew that permission.**
+>
+> Rather than presenting only the messages favourable to my position, I intend to provide the complete available context so that readers can independently evaluate his conduct, our commercial arrangement, and the circumstances that led to this dispute.
+>
+> - [Read the correspondence history and original screenshots](docs/project-history/CORRESPONDENCE.md)
+> - [View the commercial arrangement](docs/project-history/COMMERCIAL_ARRANGEMENT.md) and [project timeline](docs/project-history/TIMELINE.md)
+> - [View the technical evidence](docs/project-history/TECHNICAL_EVIDENCE.md)
